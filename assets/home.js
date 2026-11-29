@@ -1,28 +1,6 @@
 /* Shared homepage/contact behaviour. No tracking or framework dependency. */
 (() => {
   'use strict';
-  const toggle = document.getElementById('navToggle');
-  const nav = document.getElementById('siteNav');
-  const mobile = window.matchMedia('(max-width: 940px)');
-  const setMenu = open => {
-    nav.classList.toggle('open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    if (open) nav.querySelector('a').focus();
-  };
-  if (toggle && nav) {
-    toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); toggle.focus(); }
-    });
-    document.addEventListener('click', e => {
-      if (!nav.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
-    });
-    document.addEventListener('focusin', e => {
-      if (!nav.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
-    });
-    mobile.addEventListener('change', () => setMenu(false));
-  }
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 

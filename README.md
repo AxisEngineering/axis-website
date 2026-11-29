@@ -7,6 +7,7 @@ A static multi-page site: a short homepage, product/application pages and a
 dedicated `contact/` page. Homepage/contact styles and behaviour live in
 `assets/home.css` and `assets/home.js`; inner pages use the shared brand styles
 in `assets/home.css` plus `assets/site-pages.css` and `assets/site-pages.js`.
+The primary header dropdowns and mobile menu share `assets/navigation.js`.
 No build step and no dependencies.
 
 Cloudflare Web Analytics is installed once before the closing body tag on all
