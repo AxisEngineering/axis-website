@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/assets/fonts.css?v=20261015-local1">
 <link rel="stylesheet" href="/assets/home.css?v=20261129-nav1">
 <script src="/assets/navigation.js?v=20261129-nav1" defer></script>
-<link rel="stylesheet" href="/assets/site-pages.css?v=20261015-auto1">
+<link rel="stylesheet" href="/assets/site-pages.css?v=20261129-enquiry1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,9 +62,29 @@
 <main id="main" class="content-page" tabindex="-1">
   <section class="ph-hero"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Permanent-magnet brakes</div><p class="eyebrow">Product · braking</p><h1>Permanent-magnet eddy-current brakes</h1><p class="lede">We design and manufacture permanent-magnet eddy-current brakes, matching braking force and thermal capacity to your speed profile and duty.</p></div></section>
   <div class="wrap technical-content">
-    <nav class="page-index" aria-label="On this page"><span>On this page</span><a href="#force-and-speed">Braking force and speed</a><a href="#arrangements">Where the magnets sit</a><a href="#caliper">Single- or double-sided?</a><a href="#thermal-and-safety">Duty, heat and system safety</a></nav>
+    <nav class="page-index" aria-label="On this page"><span>On this page</span><a href="#force-and-speed">Braking force and speed</a><a href="#worked-example">Worked example</a><a href="#arrangements">Where the magnets sit</a><a href="#caliper">Single- or double-sided?</a><a href="#thermal-and-safety">Duty, heat and system safety</a></nav>
 <section class="psec" id="force-and-speed"><h2>Braking force and speed</h2><div class="section-body"><p>Relative motion between permanent magnets and a conductive plate induces eddy currents. These oppose motion and turn kinetic energy into heat in the plate. There are no contacting brake pads.</p>
 <p>Force varies with speed, gap, plate properties and magnet arrangement. It can peak and then fall at high speed, so the full force–speed curve must match the duty.</p><p class="callout"><strong>No zero-speed holding force.</strong> Eddy-current force falls to zero at standstill. Where a vehicle must be held at a station or on a slope, the system needs a separate holding brake.</p></div></section>
+<section class="psec" id="worked-example">
+  <h2>Worked example</h2>
+  <div class="section-body">
+    <h3>Braking force and heating over eight passes</h3>
+    <p class="example-note">Illustrative calculation using assumed inputs.</p>
+    <p>A 600 kg vehicle enters the brake at 8 m/s and leaves at 2 m/s. The brake removes <strong>18 kJ</strong> of kinetic energy per pass. The assumed force curve peaks at 1.2 kN at 5 m/s.</p>
+    <figure class="worked-chart">
+      <img src="/assets/examples/brake-force-speed.png" width="1240" height="744" loading="lazy" alt="The illustrative braking force starts at zero, reaches 1.2 kN at 5 m/s and declines at higher speed. The braking pass uses 2 to 8 m/s.">
+      <figcaption>The shaded speed range is the part of the force curve used for each pass.</figcaption>
+    </figure>
+    <figure class="worked-chart">
+      <img src="/assets/examples/brake-plate-temperature.png" width="1240" height="744" loading="lazy" alt="With 30 seconds between passes, the modelled plate temperature rises from 20 degrees Celsius to 24 after the first pass and peaks at about 36 after the eighth.">
+      <figcaption>The plate cools between passes. Each new pass adds heat before the plate has returned to ambient temperature.</figcaption>
+    </figure>
+    <p>With one pass every 30 seconds, the model gives a plate temperature of <strong>24 °C after the first pass</strong> and <strong>about 36 °C after the eighth</strong>.</p>
+    <details class="example-assumptions"><summary>Calculation assumptions</summary>
+      <p>The illustrative force curve is 2F<sub>peak</sub>r/(1 + r²), where r is speed divided by 5 m/s. On a level track, the calculation treats the 18 kJ removed in each pass as a heat pulse into an effective 5 kg of aluminium, using a specific heat capacity of 900 J/(kg·K). The plate starts at 20 °C and cools towards that temperature with an assumed 120-second time constant.</p>
+    </details>
+  </div>
+</section>
 <section class="psec" id="arrangements"><h2>Where the magnets sit</h2><div class="section-body"><div class="table-scroll" tabindex="0" role="region" aria-label="Mounting options"><table><caption>Mounting options</caption><thead><tr><th scope="col">Design choice</th><th scope="col">Track-mounted magnets</th><th scope="col">Vehicle-mounted magnets</th></tr></thead><tbody><tr><th scope="row">Vehicle carries</th><td data-label="Track-mounted magnets">A passive conductive plate or fin.</td><td data-label="Vehicle-mounted magnets">The magnet assembly.</td></tr><tr><th scope="row">Track carries</th><td data-label="Track-mounted magnets">Magnets throughout the braking zone.</td><td data-label="Vehicle-mounted magnets">A passive conductive rail.</td></tr><tr><th scope="row">Trade-off</th><td data-label="Track-mounted magnets">Light vehicles; magnet cost follows braking-zone length.</td><td data-label="Vehicle-mounted magnets">More moving mass; simpler passive track.</td></tr></tbody></table></div><section class="diagram-panel" id="diagram-brake1" aria-labelledby="diagram-brake1-title"><h3 class="diagram-title" id="diagram-brake1-title">Diagram: track-mounted magnets</h3><div class="diagram-content"><p class="diagram-hint">Illustration · not to scale. Scroll sideways if needed.</p><div class="brake-anim">
       <svg viewBox="0 0 760 250" fill="none" role="img" aria-label="Animation: a vehicle with a conductive fin runs into a permanent-magnet brake fixed to the track; the fin cuts the magnets' field, inducing eddy currents that brake the vehicle with no contact">
         <defs>

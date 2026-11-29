@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/assets/fonts.css?v=20261015-local1">
 <link rel="stylesheet" href="/assets/home.css?v=20261129-nav1">
 <script src="/assets/navigation.js?v=20261129-nav1" defer></script>
-<link rel="stylesheet" href="/assets/site-pages.css?v=20261015-auto1">
+<link rel="stylesheet" href="/assets/site-pages.css?v=20261129-enquiry1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +62,7 @@
 <main id="main" class="content-page" tabindex="-1">
   <section class="ph-hero"><div class="wrap"><div class="crumb"><a href="/">Home</a> / Linear induction motors</div><p class="eyebrow">Technology</p><h1>Linear induction motors</h1><p class="lede">We design and manufacture linear induction motors for launch, transit and industrial motion, sized around your load, speed, supply and available space.</p></div></section>
   <div class="wrap technical-content">
-    <nav class="page-index" aria-label="On this page"><span>On this page</span><a href="#principle">How a LIM works</a><a href="#configurations">Single- or double-sided?</a><a href="#mounting">Where the primary sits</a><a href="#plate-and-duty">Plate choice and sizing</a></nav>
+    <nav class="page-index" aria-label="On this page"><span>On this page</span><a href="#principle">How a LIM works</a><a href="#worked-example">Worked example</a><a href="#configurations">Single- or double-sided?</a><a href="#mounting">Where the primary sits</a><a href="#plate-and-duty">Plate choice and sizing</a></nav>
 <section class="psec" id="principle"><h2>How a LIM works</h2><div class="section-body"><p>A powered <strong>primary</strong> creates a travelling magnetic field. This induces currents in a conductive <strong>reaction plate</strong>; their interaction produces thrust across an air gap. Think of a rotary induction motor unrolled into a straight line.</p>
 <p>During motoring, the field moves faster than the plate. This speed difference—<strong>slip</strong>—affects thrust, current and plate heating. Gap, plate material and operating speed also matter.</p>
 <p>Thrust does not depend on wheel–rail grip. Gradients still add load, and the running gap and environmental conditions remain design inputs.</p><section class="diagram-panel" id="diagram-unroll" aria-labelledby="diagram-unroll-title"><h3 class="diagram-title" id="diagram-unroll-title">Diagram: a rotary motor unrolled</h3><div class="diagram-content"><p class="diagram-hint">Illustration · not to scale. Scroll sideways if needed.</p><figure class="unroll-fig">
@@ -134,6 +134,22 @@
   </svg>
   <figcaption class="diagram-cap">Unroll the ring of windings into a straight primary, and its travelling field drives the vehicle's reaction plate — thrust without contact.</figcaption>
 </figure><p class="diagram-note">Illustration only; the rotation-to-linear sequence explains the principle.</p></div></section></div></section>
+<section class="psec" id="worked-example">
+  <h2>Worked example</h2>
+  <div class="section-body">
+    <h3>Thrust as the motor speeds up</h3>
+    <p class="example-note">Illustrative calculation using assumed inputs.</p>
+    <p>A fixed-frequency supply of 50 Hz and a 60 mm pole pitch give a travelling-field speed of 6 m/s. The example shows how much thrust is available from standstill up to that speed.</p>
+    <figure class="worked-chart">
+      <img src="/assets/examples/lim-thrust-speed.png" width="1240" height="744" loading="lazy" alt="The modelled thrust starts at 141 N, peaks at about 200 N at 3.8 m/s, and falls to zero at 6 m/s.">
+      <figcaption>Illustrative thrust from a simplified three-phase equivalent circuit.</figcaption>
+    </figure>
+    <p>In this case, thrust peaks at around <strong>200 N at 3.8 m/s</strong>. At 6 m/s the reaction plate catches up with the travelling field and the modelled thrust falls to zero.</p>
+    <details class="example-assumptions"><summary>Calculation assumptions</summary>
+      <p>The simplified circuit uses a 48 V RMS per-phase Thevenin voltage, 0.60 Ω Thevenin resistance, 2.20 Ω combined leakage reactance and 0.85 Ω referred secondary resistance. Thrust is air-gap power divided by travelling-field speed. The calculation omits end effects and temperature changes.</p>
+    </details>
+  </div>
+</section>
 <section class="psec" id="configurations"><h2>Single- or double-sided?</h2><div class="section-body"><div class="table-scroll" tabindex="0" role="region" aria-label="Motor configurations"><table><caption>Motor configurations</caption><thead><tr><th scope="col">Design choice</th><th scope="col">Single-sided (SSLIM)</th><th scope="col">Double-sided (DSLIM)</th></tr></thead><tbody><tr><th scope="row">Arrangement</th><td data-label="Single-sided (SSLIM)">One primary faces a conductive plate, usually backed by steel.</td><td data-label="Double-sided (DSLIM)">Two primaries face a bare aluminium or copper fin.</td></tr><tr><th scope="row">Mechanical loads</th><td data-label="Single-sided (SSLIM)">The structure and bearings must carry the normal magnetic pull.</td><td data-label="Double-sided (DSLIM)">Symmetry can balance normal forces on the fin; the frame still carries magnetic loads.</td></tr><tr><th scope="row">Choice</th><td data-label="Single-sided (SSLIM)">One active face and no second-primary frame.</td><td data-label="Double-sided (DSLIM)">Two active faces can provide more thrust within a given track width; centring and support matter.</td></tr></tbody></table></div><section class="diagram-panel" id="diagram-build" aria-labelledby="diagram-build-title"><h3 class="diagram-title" id="diagram-build-title">Diagram: single- and double-sided construction</h3><div class="diagram-content"><p class="diagram-hint">Illustration · not to scale. Scroll sideways if needed.</p><div class="build-anim">
       <svg viewBox="0 0 720 380" fill="none" role="img" aria-label="Animation: one primary becomes a single-sided then double-sided LIM inside a frame">
         <!-- frame (drawn on in stage 4) -->
